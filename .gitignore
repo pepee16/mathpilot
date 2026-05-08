@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output PDFs (generated worksheets)
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local testing
+test_*.pdf
+cviceni.pdf
+*.tmp
